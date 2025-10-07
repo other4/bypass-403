@@ -6,6 +6,12 @@
 ![](https://img.shields.io/github/stars/others4/bypass-403)
 ![](https://img.shields.io/github/last-commit/others4/bypass-403)
 
+
+## Uses
+```bash
+go run main.go -url http://target.com -path system
+```
+
 ## Update V1.1.1 🚀 
 - Changing some color
 
